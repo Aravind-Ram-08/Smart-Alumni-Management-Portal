@@ -2254,6 +2254,44 @@ textarea.form-control {
   color: var(--cyan-dark)
 }
 
+/* ── AI FOLLOW-UP SUGGESTION CHIPS ─────────────────────────── */
+.ai-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 4px 0 8px 44px;
+  animation: fadeInUp 0.25s ease;
+}
+
+.ai-chip {
+  padding: 6px 13px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text-secondary);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Inter', sans-serif;
+  white-space: nowrap;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  letter-spacing: 0.01em;
+}
+
+.ai-chip:hover {
+  background: linear-gradient(135deg, var(--cyan), var(--cyan-dark));
+  border-color: var(--cyan);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(6, 182, 212, 0.3);
+}
+
+.ai-chip:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
 /* ── ALUMNI MAP ─────────────────────────────────────────────── */
 .map-container {
   background: var(--surface);
